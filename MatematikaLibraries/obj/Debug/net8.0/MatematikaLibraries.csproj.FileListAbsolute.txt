@@ -1,0 +1,11 @@
+C:\Users\naufa\Documents\SMT6\LatihanKpl\Mod11Kpl\MatematikaLibraries\bin\Debug\net8.0\MatematikaLibraries.deps.json
+C:\Users\naufa\Documents\SMT6\LatihanKpl\Mod11Kpl\MatematikaLibraries\bin\Debug\net8.0\MatematikaLibraries.dll
+C:\Users\naufa\Documents\SMT6\LatihanKpl\Mod11Kpl\MatematikaLibraries\bin\Debug\net8.0\MatematikaLibraries.pdb
+C:\Users\naufa\Documents\SMT6\LatihanKpl\Mod11Kpl\MatematikaLibraries\obj\Debug\net8.0\MatematikaLibraries.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\naufa\Documents\SMT6\LatihanKpl\Mod11Kpl\MatematikaLibraries\obj\Debug\net8.0\MatematikaLibraries.AssemblyInfoInputs.cache
+C:\Users\naufa\Documents\SMT6\LatihanKpl\Mod11Kpl\MatematikaLibraries\obj\Debug\net8.0\MatematikaLibraries.AssemblyInfo.cs
+C:\Users\naufa\Documents\SMT6\LatihanKpl\Mod11Kpl\MatematikaLibraries\obj\Debug\net8.0\MatematikaLibraries.csproj.CoreCompileInputs.cache
+C:\Users\naufa\Documents\SMT6\LatihanKpl\Mod11Kpl\MatematikaLibraries\obj\Debug\net8.0\MatematikaLibraries.dll
+C:\Users\naufa\Documents\SMT6\LatihanKpl\Mod11Kpl\MatematikaLibraries\obj\Debug\net8.0\refint\MatematikaLibraries.dll
+C:\Users\naufa\Documents\SMT6\LatihanKpl\Mod11Kpl\MatematikaLibraries\obj\Debug\net8.0\MatematikaLibraries.pdb
+C:\Users\naufa\Documents\SMT6\LatihanKpl\Mod11Kpl\MatematikaLibraries\obj\Debug\net8.0\ref\MatematikaLibraries.dll
